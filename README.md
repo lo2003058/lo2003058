@@ -1,26 +1,27 @@
 # Hi there, I'm Yin 👋
 
-**Full-Stack Developer | Shopify Expert | AI Integration Specialist**
+**Full-Stack Developer | Shopify Expert | AI Integration**
 
-I'm a passionate software engineer with 6+ years of experience building scalable web applications, e-commerce platforms, and IoT solutions. Currently developing AI-powered tools for e-commerce businesses at JobTo.ai.
+I'm a software engineer with 7+ years of experience building scalable web applications, e-commerce platforms, and IoT solutions. Currently developing AI-powered tools for e-commerce businesses at JobTo.ai, while running [BiteClip](https://biteclip.app) — a solo-built AI recipe SaaS — on the side.
 
 ## 🚀 What I'm Working On
 
-- 🛍️ Building [Jobto AI Product Description](https://apps.shopify.com/jobto-ai-product-writer) - A Shopify app that automates product descriptions using AI
+- 🍳 Building [BiteClip](https://biteclip.app) — a solo-built AI SaaS that extracts structured recipes from YouTube, Instagram, and web pages (EN / FR / 繁中)
+- 🛍️ Shipping [Jobto AI Product Description](https://apps.shopify.com/jobto-ai-product-writer) — a Shopify app that automates product descriptions using AI
 - 🤖 Developing conversational AI chatbots for e-commerce customer support
-- 📊 Creating full-stack e-commerce platforms with modern tech stacks
+- ☁️ Deploying microservices on Google Cloud Platform (Cloud Run)
 
 ## 💼 Professional Experience
 
 ### Current Role
-**Programmer @ JobTo.ai** *(Jul 2025 - Present)*
-- Developed full-stack Shopify app with 100% subscription billing integration
-- Built AI-powered chatbot systems using OpenAI API and NestJS
+**Programmer @ JobTo.ai** *(Jul 2025 – Present)*
+- Built full-stack Shopify app with complete subscription billing via Shopify Billing API
+- Developed AI-powered chatbot systems using OpenAI API and NestJS
 - Deployed microservices on Google Cloud Platform (Cloud Run)
 
 ### Previous Highlights
-- **Senior Software Engineer @ Lan Kwai Fong Group** - Improved database performance by 40%, launched campaign site with 15,000+ users
-- **Web Developer @ INDZZ Group** - Delivered government projects with Water Supplies Department, built MTR partnership platform
+- **Senior Software Engineer @ Lan Kwai Fong Group** — Improved DB query performance by 40%, launched campaign site with 1,500+ users in Q1, led RPA initiatives reducing processing time by 60%
+- **Web Developer @ INDZZ Group** — Delivered government project with HK Water Supplies Department, built MTR + PCCW partnership platform (1,000+ MAU, 500+ bookings/mo)
 
 ## 🛠️ Tech Stack
 
@@ -47,6 +48,7 @@ I'm a passionate software engineer with 6+ years of experience building scalable
 
 ### Database & Cloud
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -55,9 +57,16 @@ I'm a passionate software engineer with 6+ years of experience building scalable
 ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
 ![Stripe](https://img.shields.io/badge/-Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ## 🎯 Featured Projects
+
+### 🍳 [BiteClip](https://biteclip.app)
+Solo-built AI SaaS extracting structured recipes from YouTube, Instagram, and web pages
+- **Tech**: Next.js, NestJS, PostgreSQL, Stripe, OpenAI / Gemini, GCP
+- **Features**: Multi-language output (EN / FR / 繁中), batch processing up to 5 URLs in parallel, personal recipe library with search and custom collections
+- **Monetization**: 3-tier subscription (Free / Lite / Pro) with full Stripe integration
 
 ### 📱 E-commerce Platform
 A full-stack e-commerce platform with separate admin panel and client application
@@ -68,7 +77,7 @@ A full-stack e-commerce platform with separate admin panel and client applicatio
 ### 🎵 [ESP32 Spotify Display](https://github.com/lo2003058/esp32-spotify-display)
 IoT device showing real-time Spotify track information on AMOLED display
 - **Tech**: C/C++, ESP32, Spotify API
-- **Features**: Multi-language support (中/EN/日), WiFi auto-config, OAuth authentication
+- **Features**: Multi-language support (中 / EN / 日), WiFi auto-config, OAuth authentication
 - **Hardware**: LilyGo T-Display S3
 
 ### 🖼️ [Images2cHeader](https://github.com/lo2003058/Images2cHeader)
@@ -78,24 +87,26 @@ Developer tool for embedded systems development
 
 ## 🏆 Achievements
 
+- 🚀 Solo-launched [BiteClip](https://biteclip.app) — AI SaaS with multi-language support and Stripe-tiered subscriptions
 - 📱 Published Shopify app on official App Store
-- 👥 Launched campaign site with 2,000+ registered users
-- ⚡ Reduced processing time by 60% through automation
-- 🤝 Delivered government projects with Hong Kong Water Supplies Department
+- 👥 Launched campaign site with 1,500+ registered users in Q1
+- ⚡ Reduced processing time by 60% through RPA automation
+- 🤝 Delivered government project with Hong Kong Water Supplies Department
 
 ## 💡 Areas of Expertise
 
-- **E-commerce Development**: Shopify apps, payment integrations, subscription systems
-- **AI Integration**: OpenAI API, conversational AI, chatbot development
-- **Full-Stack Development**: React/Vue/Next.js frontend + Node.js/NestJS backend
+- **E-commerce Development**: Shopify apps, Billing API, Admin API, payment integrations, subscription systems
+- **AI Integration**: OpenAI, Gemini, Claude APIs, conversational AI, AI-powered SaaS products
+- **Full-Stack Development**: React / Vue / Next.js frontend + Node.js / NestJS backend
 - **Cloud Architecture**: GCP (Cloud Run, Cloud SQL), AWS, Azure
-- **Database Design**: PostgreSQL, MongoDB, Redis optimization
-- **IoT/Embedded Systems**: ESP32, C/C++, Spotify API integration
+- **Database Design**: PostgreSQL, MySQL, Firebase
+- **IoT / Embedded**: ESP32, C/C++, hardware integration with web APIs
 
 ## 📫 Let's Connect
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/iamyin)
-- 🌐 Location: Toronto, Canada
+- 🌐 Portfolio: [iamyin.me](https://iamyin.me)
+- 🌍 Location: Toronto, Canada
 
 ---
 
