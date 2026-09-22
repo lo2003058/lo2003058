@@ -1,23 +1,25 @@
 # Hi there, I'm Yin 👋
 
-**Full-Stack Developer | Shopify Expert | AI Integration**
+**Full-Stack Developer | AI Integration | E-commerce & Automation**
 
-I'm a software engineer with 7+ years of experience building scalable web applications, e-commerce platforms, and IoT solutions. Currently developing AI-powered tools for e-commerce businesses at JobTo.ai, while running [BiteClip](https://biteclip.app) — a solo-built AI recipe SaaS — on the side.
+I'm a software engineer with 7+ years of experience building scalable web applications, e-commerce platforms, and IoT solutions. Open to new full-stack opportunities in Canada — meanwhile running [BiteClip](https://biteclip.app), a solo-built AI recipe SaaS, and shipping side projects that span research, real-time collaboration, and everyday tools.
 
 ## 🚀 What I'm Working On
 
-- 🍳 Building [BiteClip](https://biteclip.app) — a solo-built AI SaaS that extracts structured recipes from YouTube, Instagram, and web pages (EN / FR / 繁中)
-- 🛍️ Shipping [Jobto AI Product Description](https://apps.shopify.com/jobto-ai-product-writer) — a Shopify app that automates product descriptions using AI
-- 🤖 Developing conversational AI chatbots for e-commerce customer support
-- ☁️ Deploying microservices on Google Cloud Platform (Cloud Run)
+- 🍳 Building [BiteClip](https://biteclip.app) — a solo-built AI SaaS that extracts structured recipes from YouTube, Instagram, and web pages (EN / FR / JA / 繁中 / 粵)
+- 🧳 Building Butabi (豚旅) — a real-time collaborative trip planner with Supabase Realtime, Postgres RLS, and a layered Repository/Service architecture
+- 🪰 Researching whether a fruit fly's real neural wiring beats an equivalent random network at predicting mahjong moves — [flymj](https://github.com/lo2003058/flymj)
+- 🧾 Fixing a Canadian POS terminal bug that quietly overcharges tips on tax — Don't Tip the Tax
+- 💼 Open to new full-stack opportunities — let's talk!
 
 ## 💼 Professional Experience
 
-### Current Role
-**Programmer @ JobTo.ai** *(Jul 2025 – Present)*
-- Built full-stack Shopify app with complete subscription billing via Shopify Billing API
-- Developed AI-powered chatbot systems using OpenAI API and NestJS
-- Deployed microservices on Google Cloud Platform (Cloud Run)
+### Most Recent Role
+**Programmer @ JobTo.ai** *(Jul 2025 – Aug 2026)*
+- Designed and built "Japan Product Analyze" end-to-end — a WhatsApp-driven cross-border group-buy commerce platform (NestJS GraphQL/REST backend, Next.js staff admin console, Next.js customer & wholesale storefront) serving live buyer groups across Hong Kong, the UK, and Canada
+- Built the AI pipeline behind it — a vision LLM turns a staff photo into a structured product listing, and a separate multi-stage LLM pipeline turns noisy WhatsApp group chat into structured orders — provider (OpenAI/Gemini) switchable at runtime with no redeploy
+- Engineered a multi-region pricing and promotions engine (HK/UK/CA) around an immutable price-lock, integrated with a third-party logistics provider for fulfilment
+- Shipped full-stack Shopify app "Jobto AI Product Description" with complete subscription billing via the Shopify Billing API
 
 ### Previous Highlights
 - **Senior Software Engineer @ Lan Kwai Fong Group** — Improved DB query performance by 40%, launched campaign site with 1,500+ users in Q1, led RPA initiatives reducing processing time by 60%
@@ -49,7 +51,9 @@ I'm a software engineer with 7+ years of experience building scalable web applic
 ### Database & Cloud
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
@@ -64,9 +68,27 @@ I'm a software engineer with 7+ years of experience building scalable web applic
 
 ### 🍳 [BiteClip](https://biteclip.app)
 Solo-built AI SaaS extracting structured recipes from YouTube, Instagram, and web pages
-- **Tech**: Next.js, NestJS, PostgreSQL, Stripe, OpenAI / Gemini, GCP
-- **Features**: Multi-language output (EN / FR / 繁中), batch processing up to 5 URLs in parallel, personal recipe library with search and custom collections
+- **Tech**: Next.js, NestJS, PostgreSQL, Stripe, OpenAI / Gemini / Perplexity Sonar, GCP
+- **Features**: 5 locales (EN/FR/JA/zh-HK/zh-TW), batch processing up to 5 URLs in parallel, personal recipe library with search and custom collections, regex + LLM prompt-injection defence-in-depth
 - **Monetization**: 3-tier subscription (Free / Lite / Pro) with full Stripe integration
+
+### 🧳 Butabi (豚旅) — Collaborative Trip Planner *(private repo)*
+Real-time collaborative trip-planning and day-of companion app — co-edited itineraries, candidate-place bookmarking, a shared multi-user doodle board, then a live "today's schedule" view for the actual travel days
+- **Tech**: Next.js, TypeScript, Prisma, Supabase (Postgres + Auth + Realtime + Storage), Tailwind CSS, Zustand
+- **Architecture**: layered Repository / Service / thin-controller design inside an otherwise purely functional React app; Prisma writes as the service role while Postgres RLS governs client-side Realtime reads
+- **Details**: trilingual from day one (Cantonese / formal Chinese / English), falls back to an in-memory mock store with zero backend configured
+
+### 🪰 [flymj — Fruit Fly Connectome vs. Mahjong AI](https://github.com/lo2003058/flymj)
+Research project testing whether a fruit fly's real mushroom-body wiring beats an equivalently-shaped random network at predicting mahjong moves
+- **Tech**: Python, PyTorch, Streamlit, Polars / PyArrow
+- **Findings**: the real connectome (65.73%) and a degree-matched random rewiring (65.61%) showed no significant difference — both beat a dense baseline (65.29%); a 10x increase in training data moved accuracy further than any wiring change
+- **Ships**: a playable Streamlit app against three AI opponents with a live fly-brain activation heatmap
+
+### 🧾 Don't Tip the Tax *(private repo)*
+Browser-only calculator fixing a Canadian POS bug where card terminals compute tip presets on the post-tax total, inflating tips beyond what customers intend
+- **Tech**: Next.js, TypeScript, Tailwind CSS, Zustand, Vitest
+- **Coverage**: all ten provinces and three territories, including split food/alcohol tax rules
+- **Deploy**: static Next.js export served from a Cloudflare Worker, 80% test-coverage floor enforced in CI
 
 ### 📱 E-commerce Platform
 A full-stack e-commerce platform with separate admin panel and client application
@@ -88,7 +110,9 @@ Developer tool for embedded systems development
 ## 🏆 Achievements
 
 - 🚀 Solo-launched [BiteClip](https://biteclip.app) — AI SaaS with multi-language support and Stripe-tiered subscriptions
-- 📱 Published Shopify app on official App Store
+- 🪰 Ran a from-scratch connectome-vs-mahjong research project — found that sparse wiring *shape*, not a fly's particular wiring diagram, drives performance
+- 🌍 Shipped a live cross-border WhatsApp commerce platform spanning three regions (HK / UK / Canada), from AI product intake through pricing, logistics, and reporting
+- 📱 Published a Shopify app on the official App Store
 - 👥 Launched campaign site with 1,500+ registered users in Q1
 - ⚡ Reduced processing time by 60% through RPA automation
 - 🤝 Delivered government project with Hong Kong Water Supplies Department
@@ -98,7 +122,8 @@ Developer tool for embedded systems development
 - **E-commerce Development**: Shopify apps, Billing API, Admin API, payment integrations, subscription systems
 - **AI Integration**: OpenAI, Gemini, Claude APIs, conversational AI, AI-powered SaaS products
 - **Full-Stack Development**: React / Vue / Next.js frontend + Node.js / NestJS backend
-- **Cloud Architecture**: GCP (Cloud Run, Cloud SQL), AWS, Azure
+- **Real-Time & Collaboration**: Supabase Realtime, Postgres RLS, multi-user live sync
+- **Cloud Architecture**: GCP (Cloud Run, Cloud SQL), Cloudflare Workers, AWS, Azure
 - **Database Design**: PostgreSQL, MySQL, Firebase
 - **IoT / Embedded**: ESP32, C/C++, hardware integration with web APIs
 
