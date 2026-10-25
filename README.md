@@ -2,19 +2,23 @@
 
 **Full-Stack Developer | AI Integration | E-commerce & Automation**
 
-I'm a software engineer with 7+ years of experience building scalable web applications, e-commerce platforms, and IoT solutions. Open to new full-stack opportunities in Canada — meanwhile running [BiteClip](https://biteclip.app), a solo-built AI recipe SaaS, and shipping side projects that span research, real-time collaboration, and everyday tools.
+I'm a software engineer with 7+ years of experience building scalable web applications, e-commerce platforms, and IoT solutions. Currently a developer at CIBC. On the side I run [BiteClip](https://biteclip.app), a solo-built AI recipe SaaS, and ship side projects that span research, real-time collaboration, and everyday tools.
 
 ## 🚀 What I'm Working On
 
+- 🏦 Working on the data platform behind CIBC Wealth Management (Azure Data Factory, Databricks, Synapse)
 - 🍳 Building [BiteClip](https://biteclip.app) — a solo-built AI SaaS that extracts structured recipes from YouTube, Instagram, and web pages (EN / FR / JA / 繁中 / 粵)
 - 🧳 Building Butabi (豚旅) — a real-time collaborative trip planner with Supabase Realtime, Postgres RLS, and a layered Repository/Service architecture
 - 🪰 Researching whether a fruit fly's real neural wiring beats an equivalent random network at predicting mahjong moves — [flymj](https://github.com/lo2003058/flymj)
 - 🧾 Fixing a Canadian POS terminal bug that quietly overcharges tips on tax — Don't Tip the Tax
-- 💼 Open to new full-stack opportunities — let's talk!
-
 ## 💼 Professional Experience
 
-### Most Recent Role
+### Current Role
+**Software/Application Developer @ CIBC** *(Sep 2026 – Present)*
+- Investigate failing Azure Data Factory pipelines, tracing issues through Databricks and Synapse config tables to their root cause
+- Prepare decommissioning of obsolete data feeds, map downstream dependencies, and validate data changes with SQL-based test cases
+
+### Previous Role
 **Programmer @ JobTo.ai** *(Jul 2025 – Aug 2026)*
 - Designed and built "Japan Product Analyze" end-to-end — a WhatsApp-driven cross-border group-buy commerce platform (NestJS GraphQL/REST backend, Next.js staff admin console, Next.js customer & wholesale storefront) serving live buyer groups across Hong Kong, the UK, and Canada
 - Built the AI pipeline behind it — a vision LLM turns a staff photo into a structured product listing, and a separate multi-stage LLM pipeline turns noisy WhatsApp group chat into structured orders — provider (OpenAI/Gemini) switchable at runtime with no redeploy
@@ -33,7 +37,6 @@ I'm a software engineer with 7+ years of experience building scalable web applic
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C/C++](https://img.shields.io/badge/-C/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
 ### Frontend
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -55,6 +58,8 @@ I'm a software engineer with 7+ years of experience building scalable web applic
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Databricks](https://img.shields.io/badge/-Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ### E-commerce & AI
@@ -124,6 +129,7 @@ Developer tool for embedded systems development
 - **Full-Stack Development**: React / Vue / Next.js frontend + Node.js / NestJS backend
 - **Real-Time & Collaboration**: Supabase Realtime, Postgres RLS, multi-user live sync
 - **Cloud Architecture**: GCP (Cloud Run, Cloud SQL), Cloudflare Workers, AWS, Azure
+- **Data Platforms**: Azure Data Factory, Azure Synapse, Databricks
 - **Database Design**: PostgreSQL, MySQL, Firebase
 - **IoT / Embedded**: ESP32, C/C++, hardware integration with web APIs
 
