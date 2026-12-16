@@ -6,7 +6,7 @@ I'm a software engineer with 7+ years of experience building scalable web applic
 
 ## 🚀 What I'm Working On
 
-- 🏦 Working on the data platform behind CIBC Wealth Management (Azure Data Factory, Databricks, Synapse)
+- 🏦 Working on the data platform behind CIBC (Azure Data Factory, Databricks, Synapse)
 - 🍳 Building [BiteClip](https://biteclip.app) — a solo-built AI SaaS that extracts structured recipes from YouTube, Instagram, and web pages (EN / FR / JA / 繁中 / 粵)
 - 🧳 Building Butabi (豚旅) — a real-time collaborative trip planner with Supabase Realtime, Postgres RLS, and a layered Repository/Service architecture
 - 🪰 Researching whether a fruit fly's real neural wiring beats an equivalent random network at predicting mahjong moves — [flymj](https://github.com/lo2003058/flymj)
